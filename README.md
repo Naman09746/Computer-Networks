@@ -28,14 +28,19 @@ This repository is a comprehensive collection of practical implementations and t
 .
 ├── 🏗️ Capstone project/
 │   └── Network-Simulation.pkt      # Rural E-Learning Network Design
-├── 💻 Cisco Packet Tracer Files/
-│   ├── 1.Peer to Peer network.pkt  # Basic P2P connectivity
-│   ├── 2.Star/Ring/Mesh/Tree.pkt   # Network Topology Implementations
-│   ├── 3.LAN using HUB/SWITCH.pkt  # Local Area Network setups
-│   ├── 4.pingandtraceroute.pkt     # Diagnostic tools demo
-│   ├── 5.CAN.pkt                   # Campus Area Network simulation
-│   ├── 6.subnetsandmasking.pkt     # IP Subnetting practicals
-│   └── 7.Basic Home Network.pkt    # Wireless Home Network setup
+├── 💻 Cisco Packet Tracer Files (.pkt)/
+│   ├── 1.Peer to Peer network.pkt
+│   ├── 2.Mesh Topology.pkt
+│   ├── 2.Ring Topology.pkt
+│   ├── 2.Star Topology.pkt
+│   ├── 2.Tree Topology.pkt
+│   ├── 3.LAN using HUB.pkt
+│   ├── 3.LAN using SWITCH.pkt
+│   ├── 4.pingandtraceroute.pkt
+│   ├── 5. CAN.pkt
+│   ├── 6.subnetsandmasking.pkt
+│   ├── 7.Basic Home Network.pkt
+│   └── classwork_evaluation.pkt
 ├── 📊 Firewalls_Network_Security.pptx # Security & Firewall Presentation
 └── 📝 README.md                    # Project Documentation
 ```
